@@ -1,0 +1,17 @@
+{
+  "manifestVersion": 1,
+  "appId": "photo-alive-studio",
+  "buildVersion": "0.1.0-building",
+  "contentVersion": "pending.1",
+  "schemaVersions": {
+    "rightsLedger": 1
+  },
+  "createdAt": "2026-09-03T23:44:28.091Z",
+  "rollbackBuildVersion": "0.0.0-empty",
+  "files": [],
+  "datasets": [],
+  "totalBytes": 0,
+  "blocked": [
+    "Project content manifest and rights review are pending."
+  ]
+}

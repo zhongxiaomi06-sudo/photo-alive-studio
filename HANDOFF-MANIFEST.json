@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "state": "BUILDING",
+  "app": "photo-alive-studio",
+  "package": "@eazo/photo-alive-studio",
+  "port": 5106,
+  "skill": "storyboard-photo-motion",
+  "generatedAt": "2026-09-04T00:00:00.000Z",
+  "files": [
+    {
+      "path": "apps/photo-alive-studio/app.js",
+      "bytes": 15891,
+      "sha256": "aaa89f7fdf47105f580234b8f4fd54d06d50476e6de09bcef75b54db7c0e075a"
+    },
+    {
+      "path": "apps/photo-alive-studio/ARCHITECTURE.md",
+      "bytes": 768,
+      "sha256": "d0621711aadc8cc6beabb9c024d777005481926ba3b9f0d9c3175eb7a45a33a6"
+    },
+    {
+      "path": "apps/photo-alive-studio/assets/sample.jpg",
+      "bytes": 276066,
+      "sha256": "42c3f27aa14fd867e8dbd95c67134bebfc56e7ef97eeb41501b6c1938e091535"
+    },
+    {
+      "path": "apps/photo-alive-studio/capture.js",
+      "bytes": 15245,
+      "sha256": "b904c11f856df7a99df8116169faf7c483ff34aca92fdf5ffe65db785acee6a0"
+    },
+    {
+      "path": "apps/photo-alive-studio/content/data-manifest.json",
+      "bytes": 396,
+      "sha256": "782986268ec9f87b8603a58f98e2b7e27886449b1591afc16b60b107602d225f"
+    },
+    {
+      "path": "apps/photo-alive-studio/content/rights-ledger.tsv",
+      "bytes": 79,
+      "sha256": "a00a698e0579d19fde7e60d2c571c247182d13f948d4d1cedc61b05db780c8bf"
+    },
+    {
+      "path": "apps/photo-alive-studio/CONTENT.md",
+      "bytes": 743,
+      "sha256": "ea8f6d98d6e5a51c054cc10ece56f7aa2682f83a60dacbedc027208360eb1132"
+    },
+    {
+      "path": "apps/photo-alive-studio/DESIGN.md",
+      "bytes": 881,
+      "sha256": "e831f2516fa0ad296afd65231bb3265bd9719bb2c1200d39417c043fd9541e42"
+    },
+    {
+      "path": "apps/photo-alive-studio/engine.js",
+      "bytes": 11504,
+      "sha256": "c8a242febb9d016e2e0b5a78617292dce5ed351488320419f63998cdd7d2bfb8"
+    },
+    {
+      "path": "apps/photo-alive-studio/gif.js",
+      "bytes": 7260,
+      "sha256": "c2a396487dcaccad423110cd2fcbdb5c337cbe993eaa9cee976c2230dd17f8ae"
+    },
+    {
+      "path": "apps/photo-alive-studio/i18n.js",
+      "bytes": 3916,
+      "sha256": "ee0c91289966cdfebc5adc31ed55683177f4fec7c9dc1e2713fa9a26ed2baab0"
+    },
+    {
+      "path": "apps/photo-alive-studio/index.html",
+      "bytes": 7857,
+      "sha256": "9e137c33aa898f1b8aa7c16ad40b5da1e434d53189a3e24986a5e4459f0ecf0d"
+    },
+    {
+      "path": "apps/photo-alive-studio/locales/en-US.json",
+      "bytes": 2096,
+      "sha256": "10f7709cb483332598298bad65fd64f5b26e1ba1d6ffc3f62c55bf7b5b504ff1"
+    },
+    {
+      "path": "apps/photo-alive-studio/locales/zh-CN.json",
+      "bytes": 2156,
+      "sha256": "1b774be0f19fb77ff2da8d25902017e277e46f7ce38733dad2325f8d3f49890d"
+    },
+    {
+      "path": "apps/photo-alive-studio/package.json",
+      "bytes": 230,
+      "sha256": "f7637c607e4865c896fe3a8a8449f80038ee3812c861040107622fcd93e6b5d1"
+    },
+    {
+      "path": "apps/photo-alive-studio/PRODUCT.md",
+      "bytes": 731,
+      "sha256": "14cdf6abcafd6f0ffa45b0242acf5fce338982b97b46fd0b06fde5484a2ab5bf"
+    },
+    {
+      "path": "apps/photo-alive-studio/README.md",
+      "bytes": 806,
+      "sha256": "8cd14a8c63968d08dc5159b7bdff765e6c40f31f95498b65c4afc7a37c42b3d6"
+    },
+    {
+      "path": "apps/photo-alive-studio/RELEASE.md",
+      "bytes": 617,
+      "sha256": "7ac566516414ae47d6ad9bf04c9430470e8b0820ce44c280ade58af7929dd305"
+    },
+    {
+      "path": "apps/photo-alive-studio/sound.js",
+      "bytes": 1239,
+      "sha256": "513d462d8d3e3e5013a3781b73c477ccc3e3d06c5c2f2b71d8ed466741240841"
+    },
+    {
+      "path": "apps/photo-alive-studio/styles.css",
+      "bytes": 15626,
+      "sha256": "61e0be1c85d2dc734eb84ee9568be7930ff16c6d9872cd233a4abe520e46d663"
+    },
+    {
+      "path": "apps/photo-alive-studio/TESTING.md",
+      "bytes": 1087,
+      "sha256": "b39f02aa414a31af232a9bbc04b8315ab0e0d012dbc3fb698a063661a54a85b0"
+    },
+    {
+      "path": "apps/photo-alive-studio/tests/e2e/project.spec.ts",
+      "bytes": 865,
+      "sha256": "98e8ff7515871c6eedd36e0f9d3f0e3e8fc1e7602a3622fb5175a59f992e8984"
+    },
+    {
+      "path": "config/eazo-sdk-browser-shims.ts",
+      "bytes": 1768,
+      "sha256": "b137815f6ba411790bc3aa1e28508e31cdad86f4e6bb443925fcedb92f1c4cd0"
+    },
+    {
+      "path": "docs/standards/ASSET-SOURCES.md",
+      "bytes": 4126,
+      "sha256": "ac470b18df90934fadc4b051421ac83640d118c6a514c9753e9d82ef6d74b506"
+    },
+    {
+      "path": "docs/standards/COMPONENTS.md",
+      "bytes": 1037,
+      "sha256": "f31750c8139186b8056a4e432b50f08a9769c2908a626b37f7d08133aea533a5"
+    },
+    {
+      "path": "docs/standards/DESIGN.md",
+      "bytes": 2430,
+      "sha256": "5dc285b66e2b006af025c02e1fea846c8caf9b85cee9bfb21a7e55b96232ca7e"
+    },
+    {
+      "path": "docs/standards/DOCUMENTATION.md",
+      "bytes": 860,
+      "sha256": "0573f986c1b5e7dd84c1ec705b7e65f3833d4b2f9c82cfa375170678eea0ca58"
+    },
+    {
+      "path": "docs/standards/EAZO-HANDOFF.md",
+      "bytes": 601,
+      "sha256": "67411a26ee69c4ee0088ed1cea1224d955347d35d6d769416586b55377315ab7"
+    },
+    {
+      "path": "docs/standards/INHOUSE-QUALITY.md",
+      "bytes": 1754,
+      "sha256": "8bc62d8ea28ada36c07e84642d8e94d3c3cca8b37bf16d63fbadeb5b5ace2fc9"
+    },
+    {
+      "path": "docs/standards/MOBILE.md",
+      "bytes": 1509,
+      "sha256": "8dadf24c5fad596581ebbe1dcfcc2338649b1e759c8ebfa7888c5d30f7c17a82"
+    },
+    {
+      "path": "docs/standards/OWNER-PREFERENCES.md",
+      "bytes": 3277,
+      "sha256": "8c0d0f459935e92f32d19a566069570e8e784afce9b88717d5bca278c7083ea3"
+    },
+    {
+      "path": "docs/standards/WORKFLOW.md",
+      "bytes": 1183,
+      "sha256": "a53c2e7a1cd9724e6f5b28c6585eaab213d4133329f97ca2cb714f9513a07545"
+    },
+    {
+      "path": "HANDOFF-STATUS.md",
+      "bytes": 568,
+      "sha256": "ac916244d37517a475c4993afcfb8ca3398c1aed7f3feeca39d1ec145ba5f6dc"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1086,
+      "sha256": "c1e9d58176c0bfcd1b6070c01f47dfeff53ba3e94fd33e1b3740b326953fe71c"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1239,
+      "sha256": "db1007e683b633ccf53a926f2412ea29d49fdcee04a857f32a67ba5ee8ed2a1e"
+    },
+    {
+      "path": "packages/contracts/package.json",
+      "bytes": 281,
+      "sha256": "91e856548e2fb889d59e89883b0d9f2ffacef975dfea9a65825e4a10ede6dae5"
+    },
+    {
+      "path": "packages/contracts/src/flags.ts",
+      "bytes": 488,
+      "sha256": "d3aebc9fcd510cfae5129c677768728fce3a855e383feb938cec9a65863d093c"
+    },
+    {
+      "path": "packages/contracts/src/host.ts",
+      "bytes": 2685,
+      "sha256": "ff385dac6accbc1e769b86607d682e63d8f90e0d5014ee4fb8c60713f638df0f"
+    },
+    {
+      "path": "packages/contracts/src/index.ts",
+      "bytes": 108,
+      "sha256": "69afaedb243b29310a7659c67ac8d4cafd0e1115995bde7260c8450b826b1412"
+    },
+    {
+      "path": "packages/contracts/src/manifest.ts",
+      "bytes": 958,
+      "sha256": "f81851835841509461ac9cf08fbd9c96112c1898c65a85d041f7ca67acddd50f"
+    },
+    {
+      "path": "packages/contracts/src/test-result.ts",
+      "bytes": 559,
+      "sha256": "2e00572afcbe6ce24ad638cee442c99ce25cc38d3537b60981604c8568591999"
+    },
+    {
+      "path": "packages/contracts/tsconfig.json",
+      "bytes": 66,
+      "sha256": "8f6e85eeaa8025fe7b2f01763e03f32540d3e2869ae857490d685098460f4e3a"
+    },
+    {
+      "path": "packages/platform/package.json",
+      "bytes": 385,
+      "sha256": "7af6fe1429ebf7c4681ac87b81a20f58bae7565712637b1973d5c918e89ff62b"
+    },
+    {
+      "path": "packages/platform/src/adapters.ts",
+      "bytes": 7499,
+      "sha256": "09af8fd46e0f8125f969a18331c6b66891ee579a1329d496c76b1e755dc78b01"
+    },
+    {
+      "path": "packages/platform/src/atomic-cache.ts",
+      "bytes": 715,
+      "sha256": "4e309f8ee556b98d52ff6d4aa1dfe4ff9be03e5829b86161e5ea96fc190204f6"
+    },
+    {
+      "path": "packages/platform/src/flags.ts",
+      "bytes": 1330,
+      "sha256": "b5a9daafbb53db4fb6f7f834deb11ad8a27595a7c01ab5ea79f1babe9f92e8f8"
+    },
+    {
+      "path": "packages/platform/src/index.ts",
+      "bytes": 123,
+      "sha256": "1e00b9e33d8a134bb2407c805f959b17ee9132d90f71e20b27d37094a784f3b5"
+    },
+    {
+      "path": "packages/platform/src/manifest-validator.ts",
+      "bytes": 974,
+      "sha256": "adb10964949eabde5c992bf2a6b961f712488aaf2bf5f3656228900c24284542"
+    },
+    {
+      "path": "packages/platform/src/platform.test.ts",
+      "bytes": 7147,
+      "sha256": "a6d4f9dfb0ba1dc68a7e60966e8e833b3f62fd19de83557e9c7fe8ee3d678701"
+    },
+    {
+      "path": "packages/platform/tsconfig.json",
+      "bytes": 66,
+      "sha256": "8f6e85eeaa8025fe7b2f01763e03f32540d3e2869ae857490d685098460f4e3a"
+    },
+    {
+      "path": "packages/ui/package.json",
+      "bytes": 469,
+      "sha256": "1f6627e76b50443065e4c519140b00a85dd7fe4fa68bc545df1eecf8d0ab0adb"
+    },
+    {
+      "path": "packages/ui/src/audio.test.ts",
+      "bytes": 3605,
+      "sha256": "ab46cab74e088e1f6487bb68726d1d22ff0d2048ab59fca238b52774e03313ab"
+    },
+    {
+      "path": "packages/ui/src/audio.ts",
+      "bytes": 2871,
+      "sha256": "c802e4c47094746e2f3e83679778bbd0cf32ed2fee236ba4ffc20b67e33aa2d1"
+    },
+    {
+      "path": "packages/ui/src/device.test.ts",
+      "bytes": 2905,
+      "sha256": "dcc78a7324ee4264d598ad0a3b4246496d0c78849001f57aeef2b518f5140b7a"
+    },
+    {
+      "path": "packages/ui/src/device.ts",
+      "bytes": 1199,
+      "sha256": "8469d7ef420f0c7c6d07be2688953f88c871e37603d2598fbc6343caf57c0cbf"
+    },
+    {
+      "path": "packages/ui/src/ExperienceShell.tsx",
+      "bytes": 1284,
+      "sha256": "8eaae5210678fb1016f61772f416f2fa2a7e4da7e19bcbcf1f00b7e35eef9dfd"
+    },
+    {
+      "path": "packages/ui/src/index.ts",
+      "bytes": 152,
+      "sha256": "4a139637c93ba2b17a40fbd1532e51706b25408095dc0fa02a287e8b9b0a25d5"
+    },
+    {
+      "path": "packages/ui/src/MobilePrimitives.tsx",
+      "bytes": 2078,
+      "sha256": "cc184b309ec78345b026cbd09ac110bc8165596ee86f06f9ecb20aaaa9a12edc"
+    },
+    {
+      "path": "packages/ui/src/ResultCard.tsx",
+      "bytes": 773,
+      "sha256": "36d7a3284e2436f03d7e38cfe9790a3e2c3e8cb079e3cae270a7df8ee89cf932"
+    },
+    {
+      "path": "packages/ui/src/styles.css",
+      "bytes": 4389,
+      "sha256": "c14dddb0ebbc31e282df19cd4d872a396e3e227b48049004ef7f8d0eeb8de944"
+    },
+    {
+      "path": "packages/ui/tsconfig.json",
+      "bytes": 66,
+      "sha256": "8f6e85eeaa8025fe7b2f01763e03f32540d3e2869ae857490d685098460f4e3a"
+    },
+    {
+      "path": "playwright.config.ts",
+      "bytes": 983,
+      "sha256": "c96fbdb760c8b78513fcbef947428e85516be62e9f7ec18e94cfc2bb9d480fbd"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "bytes": 90586,
+      "sha256": "81aff718f0261a4244eae975336d7cb68253b822f67cd92db672db16a5f437a1"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "bytes": 137,
+      "sha256": "19669c97b8b99868afef6734bcd6d9b45706aaf7eff0c2d9ea3ce6086bb09462"
+    },
+    {
+      "path": "README.md",
+      "bytes": 700,
+      "sha256": "da783d300e67e8de2932e56db7880700e2a30499e2c34bf4a49abc9fa3494f78"
+    },
+    {
+      "path": "scripts/validate-package.mjs",
+      "bytes": 1267,
+      "sha256": "625711eb007751b9532b7f99f6cd25f859ff0fe16862320f31b5e6d8bf53a388"
+    },
+    {
+      "path": "skills/storyboard-photo-motion/agents/openai.yaml",
+      "bytes": 234,
+      "sha256": "790ea6f4d4ed0a7a47ccd87ee8f8e2eade80e0941dc57772c409ea5a215a62c7"
+    },
+    {
+      "path": "skills/storyboard-photo-motion/assets/showcase.json",
+      "bytes": 852,
+      "sha256": "f967bcde5ed4cabe24401eb4fbc48d5c436d400a9a5ec0e0d4ef7a3935604de7"
+    },
+    {
+      "path": "skills/storyboard-photo-motion/scripts/showcase.mjs",
+      "bytes": 928,
+      "sha256": "6c0ee4e496a208720bc4b0ac441cffaf3a994380fba3fe5d676a0ad2018d9690"
+    },
+    {
+      "path": "skills/storyboard-photo-motion/SKILL.md",
+      "bytes": 1061,
+      "sha256": "dc681f6197ec85db9db88515c3c470b8785d6abf7241086a1dd0ac3706c442e5"
+    },
+    {
+      "path": "tests/e2e/support.ts",
+      "bytes": 2039,
+      "sha256": "396010d9059d024c846bc0276c17f015b72a1c9ee09b1e5bf493df3515749a42"
+    },
+    {
+      "path": "tsconfig.base.json",
+      "bytes": 616,
+      "sha256": "a0100d2f3c18f32db2cfffbe16bd3c891fdeafbfc2262bf22f9be2ec8ce99101"
+    },
+    {
+      "path": "types.d.ts",
+      "bytes": 62,
+      "sha256": "78e91e6407bfc80e012efa2602f3ee2a17cd571170a206d7c5656858c2e9ab25"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Photo Alive Studio</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <!-- ======== living screen ======== -->
+  <div class="stage">
+    <img id="photo" alt="" src="./assets/sample.jpg">
+    <canvas id="fx"></canvas>
+    <div class="vignette"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- ======== intro: one line, until first photo ======== -->
+  <div class="intro" id="intro">
+    <p class="line" data-i18n="heroLine">让风景照，活成屏保。</p>
+    <button class="uploadpill" id="uploadBtn" type="button">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0L7 9m5-5 5 5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+      <span data-i18n="uploadCta">放一张照片</span>
+    </button>
+  </div>
+
+  <!-- ======== chrome ======== -->
+  <div class="chrome" id="chrome">
+    <header class="topbar">
+      <button class="iconbtn" id="pickBtn" type="button" data-i18n-aria-label="pickAria" data-i18n-title="pickAria">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="9" cy="10" r="1.6" fill="currentColor" stroke="none"/><path d="m5 19 5-5 3 3 4-5 4 4"/></svg>
+      </button>
+      <div class="top-right">
+        <button class="sound-pill" id="ambientSound" type="button" aria-label="Mute photo score" aria-pressed="true">Sound on</button>
+        <button class="aipill" id="aiBtn" type="button" data-i18n-aria-label="aiAria">
+          <svg class="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg>
+          <span data-i18n="aiAction">AI 增强</span>
+        </button>
+        <button class="iconbtn" id="exportBtn" type="button" data-i18n-aria-label="exportAria" data-i18n-title="exportAria">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0 4-4m-4 4-4-4"/><path d="M4 17v1.5A2.5 2.5 0 0 0 6.5 21h11a2.5 2.5 0 0 0 2.5-2.5V17"/></svg>
+        </button>
+        <button class="iconbtn" id="worksBtn" type="button" data-i18n-aria-label="worksAria" data-i18n-title="worksAria">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5.5" width="17" height="15" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M3.5 10.5h17"/></svg>
+        </button>
+      </div>
+    </header>
+    <div class="restore-row" id="restoreRow">
+      <button type="button" data-i18n="restoreCta">还原原片</button>
+    </div>
+
+    <div class="tray">
+      <div class="eff-meta">
+        <span class="dot" id="liveDot"></span>
+        <span class="name" id="effName">晚霞流动</span>
+        <span class="rec" id="recTag" data-i18n="recTag">为你推荐</span>
+      </div>
+      <div class="chips" role="list" data-i18n-aria-label="chipsAria">
+        <button class="chip fx-sunset sel"  type="button" role="listitem" data-fx="sunset" data-i18n-aria-label="fxNameSunset"><span class="nm" data-i18n="fxSunset">晚霞</span></button>
+        <button class="chip fx-cloud"       type="button" role="listitem" data-fx="cloud"  data-i18n-aria-label="fxNameCloud"><span class="nm" data-i18n="fxCloud">云海</span></button>
+        <button class="chip fx-sea"         type="button" role="listitem" data-fx="sea"    data-i18n-aria-label="fxNameSea"><span class="nm" data-i18n="fxSea">海面</span></button>
+        <button class="chip fx-stars"       type="button" role="listitem" data-fx="stars"  data-i18n-aria-label="fxNameStars"><span class="nm" data-i18n="fxStars">星空</span></button>
+        <button class="chip fx-water"       type="button" role="listitem" data-fx="water"  data-i18n-aria-label="fxNameWater"><span class="nm" data-i18n="fxWater">溪流</span></button>
+        <button class="chip fx-city"        type="button" role="listitem" data-fx="city"   data-i18n-aria-label="fxNameCity"><span class="nm" data-i18n="fxCity">城市</span></button>
+        <button class="chip fx-snow"        type="button" role="listitem" data-fx="snow"   data-i18n-aria-label="fxNameSnow"><span class="nm" data-i18n="fxSnow">落雪</span></button>
+        <button class="chip fx-forest"      type="button" role="listitem" data-fx="forest" data-i18n-aria-label="fxNameForest"><span class="nm" data-i18n="fxForest">森林</span></button>
+      </div>
+    </div>
+
+    <p class="hintfirst" id="hintFirst" data-i18n="hintTap">轻点屏幕 · 收放控制</p>
+  </div>
+
+  <!-- ======== export sheet ======== -->
+  <div class="scrim" id="scrim"></div>
+  <section class="sheet" id="exportSheet" data-i18n-aria-label="exportTitle">
+    <div class="grab"></div>
+    <h3 data-i18n="exportTitle">导出成片</h3>
+    <div class="fmt-row">
+      <button class="fmt sel" id="fmtMp4" type="button">
+        <div class="ft" data-i18n="fmtMp4Title">MP4</div>
+        <div class="fd" data-i18n="fmtMp4Desc">视频 · 可加轻音乐<br>适合发朋友圈</div>
+      </button>
+      <button class="fmt" id="fmtGif" type="button">
+        <div class="ft" data-i18n="fmtGifTitle">GIF</div>
+        <div class="fd" data-i18n="fmtGifDesc">动图 · 无声循环<br>聊天里秒发</div>
+      </button>
+    </div>
+    <div class="opt-row">
+      <span class="lab" data-i18n="lenLabel">循环时长</span>
+      <div class="seg" id="lenSeg">
+        <button type="button" data-len="3">3s</button>
+        <button type="button" data-len="5" class="sel">5s</button>
+        <button type="button" data-len="8">8s</button>
+      </div>
+    </div>
+    <div class="opt-row" id="musicRow">
+      <span class="lab" data-i18n="musicLabel">轻音乐（MP4）</span>
+      <button class="switch" id="musicSw" type="button" data-i18n-aria-label="musicAria"></button>
+    </div>
+    <div class="opt-row" id="ratioRow">
+      <span class="lab" data-i18n="aspectLabel">画幅</span>
+      <span class="ratio-val" id="ratioVal">原图画幅 · 5 秒 · 无缝循环</span>
+    </div>
+    <button class="do-export" id="doExport" type="button" data-i18n="exportNow">开始导出</button>
+    <div class="progress" id="prog"><div class="bar" id="progBar"></div></div>
+    <div class="done-row" id="doneRow">
+      <span class="ok" id="doneTxt" data-i18n="exportDone">完成 ✓</span>
+      <button class="ghost" id="viewWorksBtn" type="button" data-i18n="viewWorks">查看「我的作品」</button>
+    </div>
+    <p class="hint-note" data-i18n="privacyNote">全部在本机处理，照片不会上传。</p>
+  </section>
+
+  <!-- ======== my works sheet ======== -->
+  <section class="sheet" id="worksSheet" data-i18n-aria-label="worksTitle">
+    <div class="grab"></div>
+    <h3 data-i18n="worksTitle">我的作品</h3>
+    <div id="worksList"></div>
+    <p class="empty-w" id="worksEmpty" data-i18n="worksEmpty">还没有作品 · 导出一段试试</p>
+    <p class="hint-note" data-i18n="worksHint">作品保存在本机，无需登录。</p>
+  </section>
+
+  <div class="toast" id="toast"></div>
+  <input type="file" id="file" accept="image/*" hidden>
+
+  <script type="module" src="./i18n.js"></script>
+  <script type="module" src="./sound.js"></script>
+  <script type="module" src="./engine.js"></script>
+  <script type="module" src="./gif.js"></script>
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./capture.js"></script>
+</body>
+</html>

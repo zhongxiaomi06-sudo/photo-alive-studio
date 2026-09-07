@@ -1,0 +1,4 @@
+interface:
+  display_name: "Storyboard Photo Motion"
+  short_description: "Plan subtle motion for one photograph"
+  default_prompt: "Use $storyboard-photo-motion to plan motion for my photo and show the result in Photo Alive Studio."

@@ -1,0 +1,17 @@
+{
+  "contractVersion": 1,
+  "skill": "storyboard-photo-motion",
+  "app": "photo-alive-studio",
+  "package": "@eazo/photo-alive-studio",
+  "port": 5106,
+  "title": "Photo Alive Studio",
+  "domain": "Plan and preview restrained motion for a single user-authorized still image.",
+  "scenario": "Animate one photo with a quiet focal movement, a secondary atmospheric effect, and an export-ready ending.",
+  "viewport": { "width": 390, "height": 844 },
+  "steps": [
+    "Choose Add a photo and select a user-authorized image or the local demo path.",
+    "Apply one primary enhancement and tune the supported motion or atmosphere controls.",
+    "Review the preview, choose a supported format, and reach the Ready export state or restart."
+  ],
+  "evidence": ["A real in-app preview with restrained motion choices and a visible export completion state."]
+}
