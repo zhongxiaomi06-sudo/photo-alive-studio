@@ -58,6 +58,9 @@
 
   "toastUpload": "开始吧，它已经动起来了",
   "toastSaved": "已存入「我的作品」",
+  "toastQuota": "设备空间不足，作品未保存。请直接下载。",
+  "toastSaveFailed": "作品保存失败，请直接下载或重试。",
+  "saveFallback": "下载未保存的作品",
   "toastEnhanced": "增强完成 · 光线与细节更通透",
   "toastRestored": "已还原原片",
   "toastBusyExport": "正在导出中，稍等片刻",

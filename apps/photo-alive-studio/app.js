@@ -283,7 +283,8 @@
         var tx = db.transaction(STORE, op.mode);
         var reqStore = tx.objectStore(STORE);
         var rq = reqStore[op.type].apply(reqStore, op.args || []);
-        rq.onsuccess = function () { resolve(rq.result); };
+        tx.oncomplete = function () { resolve(rq.result); };
+        tx.onabort = function () { reject(tx.error || new DOMException("Transaction aborted", "AbortError")); };
         rq.onerror = function () { reject(rq.error); };
       });
     });

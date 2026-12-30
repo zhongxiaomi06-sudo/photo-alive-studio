@@ -271,14 +271,20 @@
     App.makeThumb(App.state.src, 180, function (th) {
       record.thumb = th || "";
       App.saveWork(record).then(function () {
+        showDone();
         App.toast(t("toastSaved"));
-        if (App.el("worksSheet").classList.contains("on")) App.renderWorksAll();
-      }).catch(function () { App.toast(t("toastSaved")); });
+        App.renderWorksAll?.();
+      }, function (error) {
+        App.toast(t(error?.name === "QuotaExceededError" ? "toastQuota" : "toastSaveFailed"));
+        var link = document.createElement("a");
+        link.href = URL.createObjectURL(blob);
+        link.download = record.id + "." + record.ext;
+        link.textContent = t("saveFallback");
+        link.id = "saveFallback";
+        doneRow.after(link);
+      }).finally(function () { setBusy(false); });
     });
-    setBusy(false);
-    showDone();
     window.PA.setPeriod(5);
-    App.renderWorksAll?.();
   }
 
   var blobW = 0, blobH = 0;
@@ -410,6 +416,11 @@
   /* ---------- start ---------- */
   doExport.addEventListener("click", function () {
     if (App.state.busy) { App.toast(t("toastBusyExport")); return; }
+    var fallback = App.el("saveFallback");
+    if (fallback) {
+      URL.revokeObjectURL(fallback.href);
+      fallback.remove();
+    }
     if (App.state.fmt === "mp4" && !canVideo) { App.toast(t("exportUnsupported")); setFmt("gif"); return; }
     doneRow.classList.remove("on");
     setBusy(true);

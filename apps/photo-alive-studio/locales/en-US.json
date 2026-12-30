@@ -58,6 +58,9 @@
 
   "toastUpload": "It's alive now — enjoy",
   "toastSaved": "Saved to My Works",
+  "toastQuota": "Not enough storage. Work not saved. Download it instead.",
+  "toastSaveFailed": "Could not save your work. Download it or try again.",
+  "saveFallback": "Download unsaved work",
   "toastEnhanced": "Enhanced — brighter, clearer",
   "toastRestored": "Original restored",
   "toastBusyExport": "An export is already running",
